@@ -1,6 +1,6 @@
 {
   "name": "docsify-grades-reviews",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Grades.com reviews for docsify: write [grades-reviews widget=...] in a Markdown page to show your Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
   "license": "MIT",
   "author": "Grades.com <support@grades.com> (https://www.grades.com)",
