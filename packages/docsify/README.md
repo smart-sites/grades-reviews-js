@@ -30,14 +30,11 @@ See them all at [grades.com/widgets](https://www.grades.com/widgets).
 Add the script to `index.html`, before or after docsify:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/docsify-grades-reviews@1"></script>
-```
-
-Or from the GitHub repository (the same file):
-
-```html
 <script src="https://cdn.jsdelivr.net/gh/smart-sites/grades-reviews-js@docsify-v1.0.0/packages/docsify/dist/docsify-grades-reviews.min.js"></script>
 ```
+
+The same file is in the npm package `docsify-grades-reviews` (`dist/docsify-grades-reviews.min.js`), if you host
+your scripts yourself or use an npm CDN.
 
 ## Get your widget code
 
