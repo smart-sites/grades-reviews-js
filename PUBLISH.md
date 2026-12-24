@@ -61,7 +61,7 @@ gh pr create -R hexojs/site --head mikemelen:add-hexo-grades-reviews --base mast
   --title "plugin: add hexo-grades-reviews" --body-file docs/hexo-plugins-pr.md
 ```
 
-Directus Marketplace: nothing to do; check https://directus.io/extensions a few hours after the publish.
+Directus Marketplace: nothing to do; a few hours after the publish, search "Grades.com Reviews" under Settings > Marketplace in a Directus project.
 
 Payload: nothing to do; the repository carries the `payload-plugin` topic (https://github.com/topics/payload-plugin).
 
