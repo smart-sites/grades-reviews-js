@@ -27,7 +27,7 @@ See them all at [grades.com/widgets](https://www.grades.com/widgets).
 
 ## Install
 
-Add the script to `index.html`, before or after docsify:
+Add the script to `index.html`, before docsify:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/smart-sites/grades-reviews-js@docsify-v1.0.0/packages/docsify/dist/docsify-grades-reviews.min.js"></script>

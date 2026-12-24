@@ -97,6 +97,17 @@ describe('the built script', () => {
     expect(document.querySelectorAll(`script[src="${LOADER}"]`).length).toBe(1);
   });
 
+  it('also works when window.$docsify is a function (docsify 5)', () => {
+    const other = () => {};
+    (window as any).$docsify = () => ({ name: 'Docs', plugins: [other] });
+    window.eval(bundle);
+
+    const config = (window as any).$docsify({});
+    expect(config.name).toBe('Docs');
+    expect(config.plugins.length).toBe(2);
+    expect(config.plugins[1]).toBe(other);
+  });
+
   it('skips the loader with loader: false', () => {
     const { hooks } = start({ gradesReviews: { loader: false } });
     document.body.innerHTML = hooks.beforeEach!('[grades-reviews widget=abc]');
