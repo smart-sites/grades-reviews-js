@@ -50,3 +50,20 @@ provenance. Tag the commit `react-v1.0.1` afterwards (tags do not start anything
 
 The docsify script is also served from GitHub through jsDelivr at the tag `docsify-v<version>`, so
 `packages/docsify/dist` is committed; CI fails when it is not the built file.
+
+## After the first publish: directory submissions
+
+Hexo plugin list (hexo.io/plugins). The branch `add-hexo-grades-reviews` on the fork `mikemelen/site` adds
+`source/_data/plugins/hexo-grades-reviews.yml`. Open the pull request once `hexo-grades-reviews` is on npm:
+
+```sh
+gh pr create -R hexojs/site --head mikemelen:add-hexo-grades-reviews --base master \
+  --title "plugin: add hexo-grades-reviews" --body-file docs/hexo-plugins-pr.md
+```
+
+Directus Marketplace: nothing to do; check https://directus.io/extensions a few hours after the publish.
+
+Payload: nothing to do; the repository carries the `payload-plugin` topic (https://github.com/topics/payload-plugin).
+
+Sanity (sanity.io/plugins) and Svelte Society (sveltesociety.dev/submit) take a submission from a signed-in
+account: package name, npm link, repository link and the description from the package's `package.json`.
