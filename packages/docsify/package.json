@@ -40,6 +40,7 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
+    "docsify": "^4.13.1",
     "esbuild": "^0.25.0"
   },
   "publishConfig": {

@@ -99,7 +99,7 @@ npm install
 npm test
 ```
 
-The tests check the Markdown transform for every case and run the built script in jsdom with a stand-in for docsify's hooks.
+The tests check the Markdown transform for every case and run the built script in a real docsify site (docsify 4 in jsdom, pages from a local server).
 
 ## Support
 
