@@ -1,0 +1,66 @@
+{
+  "name": "@gradescom/react-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for React, Next.js and Remix: a GradesReviews component that shows your Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/grades-reviews-js.git",
+    "directory": "packages/react"
+  },
+  "bugs": "https://github.com/smart-sites/grades-reviews-js/issues",
+  "keywords": [
+    "react",
+    "react-component",
+    "nextjs",
+    "next",
+    "remix",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./widget": {
+      "types": "./dist/widget.d.ts",
+      "import": "./dist/widget.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

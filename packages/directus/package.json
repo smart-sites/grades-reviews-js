@@ -1,0 +1,53 @@
+{
+  "name": "directus-extension-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Directus: an Insights panel that shows your Google reviews and reviews from other sites with a Grades.com review widget (rating summary, carousel, grid, list).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/grades-reviews-js.git",
+    "directory": "packages/directus"
+  },
+  "bugs": "https://github.com/smart-sites/grades-reviews-js/issues",
+  "keywords": [
+    "directus",
+    "directus-extension",
+    "directus-extension-panel",
+    "directus-custom-panel",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit && directus-extension build --no-minify",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@directus/extensions-sdk": "^18.0.0",
+    "vue": "^3.5.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "directus:extension": {
+    "type": "panel",
+    "path": "dist/index.js",
+    "source": "src/index.ts",
+    "host": ">=10.10.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "docsify-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for docsify: write [grades-reviews widget=...] in a Markdown page to show your Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/grades-reviews-js.git",
+    "directory": "packages/docsify"
+  },
+  "bugs": "https://github.com/smart-sites/grades-reviews-js/issues",
+  "keywords": [
+    "docsify",
+    "docsify-plugin",
+    "docs",
+    "markdown",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "main": "./dist/docsify-grades-reviews.min.js",
+  "types": "./types/index.d.ts",
+  "files": [
+    "dist",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit && esbuild src/index.ts --bundle --minify --format=iife --target=es2017 --outfile=dist/docsify-grades-reviews.min.js --banner:js=\"/*! docsify-grades-reviews | MIT | https://www.grades.com */\"",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "unpkg": "./dist/docsify-grades-reviews.min.js",
+  "jsdelivr": "./dist/docsify-grades-reviews.min.js"
+}

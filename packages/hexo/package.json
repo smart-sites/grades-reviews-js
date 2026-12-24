@@ -1,0 +1,50 @@
+{
+  "name": "hexo-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Hexo: a grades_reviews tag that shows your Google reviews and reviews from other sites in a post or page with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/grades-reviews-js.git",
+    "directory": "packages/hexo"
+  },
+  "bugs": "https://github.com/smart-sites/grades-reviews-js/issues",
+  "keywords": [
+    "hexo",
+    "hexo-plugin",
+    "hexo-tag",
+    "plugin",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "hexo": "^8.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "grades-reviews-js",
+  "private": true,
+  "description": "Grades.com review widget packages for JavaScript frameworks and headless CMSs.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync-core.mjs",
+    "sync:check": "node scripts/sync-core.mjs --check",
+    "build": "npm run build --workspaces --if-present",
+    "test:core": "vitest run core",
+    "test": "npm run sync:check && npm run test:core && npm run build && npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "jsdom": "^27.4.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

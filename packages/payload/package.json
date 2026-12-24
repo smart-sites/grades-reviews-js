@@ -1,0 +1,64 @@
+{
+  "name": "payload-plugin-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Payload: a plugin that adds a Grades.com Reviews block to your layouts, to show Google reviews and reviews from other sites with a Grades.com review widget.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/grades-reviews-js.git",
+    "directory": "packages/payload"
+  },
+  "bugs": "https://github.com/smart-sites/grades-reviews-js/issues",
+  "keywords": [
+    "payload",
+    "payloadcms",
+    "payload-plugin",
+    "cms",
+    "headless",
+    "nextjs",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./widget": {
+      "types": "./dist/widget.d.ts",
+      "import": "./dist/widget.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p test/tsconfig.json && vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "payload": "^3.0.0"
+  },
+  "devDependencies": {
+    "payload": "^3.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

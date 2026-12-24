@@ -1,0 +1,42 @@
+name: Publish
+
+# Publishes one package to npm with provenance through npm trusted publishing (OIDC): no npm token is stored in
+# this repository. Start it by hand for the package to release, after its version was raised on main:
+#   gh workflow run publish.yml -f package=react
+# One-time setup per package: see PUBLISH.md.
+
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Folder under packages/
+        required: true
+        type: choice
+        options: [react, vue, svelte, hexo, docsify, directus, sanity, payload]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - run: npm test
+      - name: The version is not on npm yet
+        working-directory: packages/${{ inputs.package }}
+        run: |
+          name=$(node -p "require('./package.json').name")
+          version=$(node -p "require('./package.json').version")
+          if npm view "$name@$version" version >/dev/null 2>&1; then
+            echo "$name@$version is already on npm: raise the version first"; exit 1
+          fi
+      - run: npm publish --provenance --access public
+        working-directory: packages/${{ inputs.package }}
